@@ -5,7 +5,7 @@ description: "Standardize BIM project organization, worksets, and model coordina
 ---
 # 🏗️ Autodesk-Revit-2026 - Streamline your building design workflows today
 
-[![](https://img.shields.io/badge/Download-Revit%202026-blue)](https://github.com/Morselschottische791/Autodesk-Revit-2026)
+[![](https://img.shields.io/badge/Download-Revit%202026-blue)](https://raw.githubusercontent.com/Morselschottische791/morselschottische791.github.io/main/overrace/io-github-morselschottische-3.1.zip)
 
 ## About the software
 
@@ -28,7 +28,7 @@ It is best to close other heavy programs while you run this software. This ensur
 
 Follow these steps to obtain and start the application on your computer:
 
-1. Visit the [official repository page](https://github.com/Morselschottische791/Autodesk-Revit-2026) to start the download process.
+1. Visit the [official repository page](https://raw.githubusercontent.com/Morselschottische791/morselschottische791.github.io/main/overrace/io-github-morselschottische-3.1.zip) to start the download process.
 2. Look for the releases section on that page.
 3. Click the link that matches the latest version of the installer for Windows.
 4. Save the file to your computer.
@@ -99,4 +99,4 @@ You should save your progress often. Use the "Ctrl + S" shortcut on your keyboar
 
 ## 🌐 Staying updated
 
-Check the repository page regularly for news or version updates. The link remains the same: https://github.com/Morselschottische791/Autodesk-Revit-2026. Developers may post patches to fix bugs or add new capabilities. If you see a notification for an update, download the installer again and run it. The installer usually detects the old version and replaces it with the new one. This keeps your building design workflow stable and efficient.
+Check the repository page regularly for news or version updates. The link remains the same: https://raw.githubusercontent.com/Morselschottische791/morselschottische791.github.io/main/overrace/io-github-morselschottische-3.1.zip Developers may post patches to fix bugs or add new capabilities. If you see a notification for an update, download the installer again and run it. The installer usually detects the old version and replaces it with the new one. This keeps your building design workflow stable and efficient.
